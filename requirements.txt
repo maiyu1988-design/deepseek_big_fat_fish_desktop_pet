@@ -1,0 +1,8 @@
+PySide6
+requests
+Pillow
+numpy
+edge-tts
+sherpa-onnx
+pyaudiowpatch
+opencv-python
